@@ -1,6 +1,6 @@
 # Hi there, I'm Rushitha! 👋
 
-### 💻 Aspiring Full Stack Developer | 🤖 Generative AI Enthusiast | 🧩 DSA Learner
+### 💻 Aspiring Full Stack Developer | 🤖 Generative AI Enthusiast |  DSA Learner
 
 I'm a Computer Science and Engineering student at **RGUKT RK Valley**, passionate about building practical applications, exploring AI-powered technologies, and solving real-world problems through code.
 
